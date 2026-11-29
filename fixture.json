@@ -1,0 +1,38 @@
+{
+  "title": "隔离事件审计的精确差分重放",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "handles": [
+          "a",
+          "b"
+        ],
+        "ops": [
+          "new",
+          "revoke",
+          "reuse",
+          "observe"
+        ],
+        "keepOld": false
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "handles": [
+          "x",
+          "y"
+        ],
+        "ops": [
+          "new",
+          "revoke",
+          "reuse",
+          "observe"
+        ],
+        "keepOld": true
+      }
+    }
+  ],
+  "exercise": "不同写法的虚拟句柄同构，但已撤销与仍活跃不可归并"
+}
